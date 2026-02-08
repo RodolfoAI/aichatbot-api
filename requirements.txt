@@ -1,0 +1,7 @@
+Swashbuckle: dotnet add ChatBotApi.csproj package Swashbuckle.AspNetCore -v 6.2.3
+
+AzureAI: dotnet add package Azure.AI.OpenAI --prerelease 1.0.0-beta.8
+
+Microsoft.EntityFrameworkCore	7.0.13
+
+Microsoft.EntityFrameworkCore.SqlServer 7.0.13

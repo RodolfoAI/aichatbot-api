@@ -1,0 +1,4 @@
+{
+    "appService.defaultWebAppToDeploy": "/subscriptions/03a3b2a3-0738-43b7-b73b-88384c1703d5/resourceGroups/appsvc_windows_centralus/providers/Microsoft.Web/sites/tca-chatbot-api",
+    "appService.deploySubpath": "bin\\publish"
+}
